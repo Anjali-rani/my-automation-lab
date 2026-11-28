@@ -12,4 +12,4 @@ Semantic search and grounded Q&A over enterprise automation rules using **Chroma
  ### 2. PDF RAG Q&A Assistant (`pdf_rag.py`)
 Multi-page PDF ingestion with **PyPDF**, vector indexing in **ChromaDB**, and automatic LLM fallback for reliable document Q&A.
 
- !(image-2.png)
+ ![alt text](image-3.png)
