@@ -1,0 +1,2 @@
+Timestamp,Vendor,Amount,Matched_Policy,Route_To,Confidence,Reason
+2026-11-28T21:35:32.739083,ABC Cloud Services,6500.0,"IT software or cloud invoices above $2,000 require Security & VP sign-off.",UiPath_Action_Center,1.0,Invoice amount of $6500 exceeds the $2000 threshold for Security & VP sign-off.
